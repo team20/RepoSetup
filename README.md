@@ -9,7 +9,7 @@ Instructions also exist at https://docs.wpilib.org/en/latest/docs/zero-to-robot/
 3. Select the template project type, use Java, then select `Command Robot Skeleton (Advanced)`.
 4. Choose a folder to place your project in.
 5. Choose a project name.
-6. Put in your team number (20).
+6. Put in your team number (20)MAIN or (9980)ROOKIE.
 7. Check the `Enable Desktop Support` checkbox.
 8. Click `Generate Project`.
 9. Open the folder and trust all the authors.
@@ -20,13 +20,13 @@ Copy the `eclipse-formatter.xml` file in the repo into your robot project. This 
 
 Next you'll setup code formatting in Gradle. Instructions for setup exist at https://docs.wpilib.org/en/latest/docs/software/advanced-gradlerio/code-formatting.html, but this will also have instructions for convenience.
 
-Go to `build.gradle` and copy and add spotless as a plugin by adding `id 'com.diffplug.spotless' version '7.0.2'` to the `plugins` block. The version will change over time, you can look at https://github.com/diffplug/spotless/blob/main/plugin-gradle/CHANGES.md for the latest version. The start of your `build.gradle` file should look like this (versions will be different):
+Go to `build.gradle` and copy and add spotless as a plugin by adding `id 'com.diffplug.spotless' version '8.0.0'` to the `plugins` block. The version will change over time, you can look at https://github.com/diffplug/spotless/blob/main/plugin-gradle/CHANGES.md for the latest version. The start of your `build.gradle` file should look like this (versions will be different):
 
 ```groovy
 plugins {
    	id "java"
-   	id "edu.wpi.first.GradleRIO" version "2025.1.1"
-   	id 'com.diffplug.spotless' version '7.0.2'
+   	id "edu.wpi.first.GradleRIO" version "2025.3.2"
+   	id 'com.diffplug.spotless' version '8.0.0'
 }
 ```
 
